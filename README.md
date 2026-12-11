@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-<h1 align="center">自媒体工作台</h1>
+<h1 align="center">自媒体工作台 · Self-Media Workbench</h1>
 
 <p align="center"><b>DeepSeek Harness 的一个插件。记一句灵感，一键做出脚本、封面、配图和分镜。</b></p>
 
